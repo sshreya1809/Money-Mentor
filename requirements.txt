@@ -1,0 +1,6 @@
+streamlit
+plotly
+google-generativeai
+openai
+pytest
+hypothesis
